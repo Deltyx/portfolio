@@ -1,0 +1,70 @@
+@import "../../assets/theme/theme.css";
+
+.about-section {
+    padding-left: 8rem;
+    flex-grow: 1;
+}
+
+.about-text-zone {
+    padding: 2rem;
+}
+
+.about-text-zone > p {
+    font-family: var(--primary-font);
+    letter-spacing: 4px;
+    color: var(--tertiary-font-color);
+}
+
+.about-text-zone > .btn {
+    margin-top: 2rem;
+}
+
+.title-presentation {
+    word-spacing: 1rem;
+}
+
+.title-presentation > span {
+    font-size: 5rem;
+    line-height: 5rem;
+}
+
+@media (max-width: 1024px) {
+    .about-section {
+        padding-left: 0;
+        padding-top: 48px;
+    }
+    .title-presentation > span {
+        font-size: 4rem;
+        line-height: 4rem;
+    }
+}
+
+@media (max-width: 624px) {
+    .title-presentation {
+        word-spacing: 0.8rem;
+    }
+    .title-presentation > span {
+        font-size: 3rem;
+        line-height: 3rem;
+    }
+}
+
+@media (max-width: 448px) {
+    .title-presentation {
+        word-spacing: 0.7rem;
+    }
+    .title-presentation > span {
+        font-size: 2.5rem;
+        line-height: 2.5rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .title-presentation {
+        word-spacing: 0.5rem;
+    }
+    .title-presentation > span {
+        font-size: 2rem;
+        line-height: 2rem;
+    }
+}

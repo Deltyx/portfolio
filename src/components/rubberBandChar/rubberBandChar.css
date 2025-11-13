@@ -1,0 +1,19 @@
+@import "../../animations/animations.css";
+@import "../../assets/theme/theme.css";
+
+.rubbberBandChar {
+    display: inline-block;
+    color: var(--primary-font-color);
+    letter-spacing: -3px;
+
+    transition: all 0.3s ease-out;
+    font-family: var(--primary-font);
+}
+
+.rubbberBandChar:hover {
+    color: var(--secondary-font-color);
+}
+
+.rubbberBand {
+    animation: rubberband 800ms alternate;
+}

@@ -1,0 +1,12 @@
+.navbar-logo {
+    height: 72px;
+    width: 72px;
+    align-self: center;
+}
+
+@media (max-width: 1024px) {
+    .navbar-logo {
+        height: 32px;
+        width: 32px;
+    }
+}

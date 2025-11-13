@@ -1,0 +1,13 @@
+:root {
+    --primary-font-color: #fff;
+    --secondary-font-color: #00feda;
+    --secondary-font-color-alt: #fd2e71;
+    --tertiary-font-color: #8d8d8d;
+
+    --primary-background-color: #1d1d1d;
+    --secondary-background-color: #181818;
+    --secondary-background-color-alt: #282828;
+    --tertiary-background-color: #000000;
+
+    --primary-font: "Pragmatica Bold", arial;
+}
