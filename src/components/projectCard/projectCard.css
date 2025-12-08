@@ -1,0 +1,39 @@
+@import "../../assets/theme/theme.css";
+
+.project-card {
+  position: relative;
+  border-radius: 10px;
+  padding: 16px;
+  background: var(--secondary-background-color-alt);
+}
+
+.project-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  padding: 3px; /* épaisseur de la bordure */
+  background: linear-gradient(25deg, var(--secondary-font-color), var(--secondary-font-color) 10%, var(--secondary-font-color-alt), var(--secondary-font-color));
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.project-image {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.project-title {
+  margin: 12px 0 8px;
+  font-size: 1.2rem;
+  color: var(--primary-font-color);
+}
+
+.project-description {
+  font-size: 0.9rem;
+  color: var(--tertiary-font-color);
+}

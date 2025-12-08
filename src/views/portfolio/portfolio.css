@@ -1,0 +1,14 @@
+@import "../../assets/theme/theme.css";
+
+.portfolio-section {
+    width: 100%;
+    padding-left: 8rem;
+    margin-left: 2rem;
+    font-family: var(--primary-font);
+}
+
+.title-presentation-works {
+    color: var(--primary-font-color);
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}

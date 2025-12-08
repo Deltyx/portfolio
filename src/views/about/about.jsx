@@ -7,7 +7,7 @@ function About() {
     return (
         <section className="about-section">
             <div className="about-text-zone">
-                <h1 className="title-presentation" aria-label="Hi, I'm Alexis, web developper">
+                <h1 className="title-presentation-about" aria-label="Hi, I'm Alexis, web developper">
                     <RubberBandText text="Hi," />
                     <br />
                     <RubberBandText text="I'm Alexis," />
